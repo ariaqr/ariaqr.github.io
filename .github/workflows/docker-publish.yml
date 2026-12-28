@@ -30,10 +30,13 @@ jobs:
           tags: |
             ariaqr/qr-print-checklist:latest
             ariaqr/qr-print-checklist:sha-${{ github.sha }}
+      # Scoped PATs cannot update the Hub description (403); overview is
+      # maintained in the Hub UI, so do not fail the publish for this.
       - uses: peter-evans/dockerhub-description@v4
+        continue-on-error: true
         with:
           username: ariaqr
           password: ${{ secrets.DOCKERHUB_TOKEN }}
           repository: ariaqr/qr-print-checklist
-          short-description: "Self-hosted picture QR print checklist, size planner and decode-verification notes from AriaQR (ariaqr.com)."
+          short-description: "Self-hosted QR print checklist & size planner from AriaQR (ariaqr.com)."
           readme-filepath: ./DOCKERHUB.md
