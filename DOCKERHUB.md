@@ -1,4 +1,4 @@
-[![AriaQR](https://ariaqr.com/assets/logo.png)](https://ariaqr.com)
+[![AriaQR](https://github.com/ariaqr.png?size=96)](https://ariaqr.com)
 
 # AriaQR QR Print Checklist
 
